@@ -1,6 +1,6 @@
 
 ***
-_**!!!WARNING!!! for authorized developers only! If you do not have permissions for committing into SVN repository, then you can create a PR on Github**_
+_**!!!WARNING!!! For authorized developers only! If you do not have permissions for committing into SVN repository, then you can create a PR on Github**_
 ***
 
 # Clone svn repository
