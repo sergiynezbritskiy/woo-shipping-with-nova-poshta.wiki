@@ -1,3 +1,6 @@
+
+***
+for authorized developers only, if you do not have permissions for committing into svn repository, just create a PR on Github
 # Clone svn repository
 Go to repository root directory and run `svn co https://plugins.svn.wordpress.org/woo-shipping-for-nova-poshta svn.wordpress.org`. This must clone svn repository into your git repository.
 
